@@ -1,0 +1,27 @@
+$font-main: "Outfit", sans-serif;
+
+$blue-dark: #1e3c72;
+$blue-light: #0078ff;
+$grey-light: #ddd;
+$grey-bg: lightgrey;
+$white: #fff;
+$shadow: rgba(0,0,0,0.15);
+
+@mixin gradient($from, $to) {
+  background: linear-gradient(135deg, $from, $to);
+}
+
+$bg-dark: #0f1115; $bg-panel: #1a1d23; 
+$bg-header: linear-gradient(135deg, #0d1b2a, #1b263b); 
+$bg-footer: linear-gradient(135deg, #0d1b2a, #1b263b); 
+$text-light: #e6e6e6; 
+$text-muted: #9aa0a6; 
+$border-light: rgba(255, 255, 255, 0.1); 
+$shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.4); 
+$sent-msg: #2d6cdf; 
+$received-msg: #2a9d8f;
+
+$border-color: #ccc;
+$bg-light: #f0f0f0;
+$bg-item: #fafafa;
+$bg-hover: #eaeaea;
